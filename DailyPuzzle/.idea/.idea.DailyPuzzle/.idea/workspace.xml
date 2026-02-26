@@ -9,17 +9,7 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="9b2445c2-f575-41a9-9d6b-36fe20821410" name="Changes" comment="">
-      <change beforePath="$PROJECT_DIR$/.idea/.idea.DailyPuzzle/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/.idea.DailyPuzzle/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/DailyPuzzle/Dockerfile" beforeDir="false" afterPath="$PROJECT_DIR$/DailyPuzzle/Dockerfile" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/DailyPuzzle/obj/DailyPuzzle.csproj.nuget.dgspec.json" beforeDir="false" afterPath="$PROJECT_DIR$/DailyPuzzle/obj/DailyPuzzle.csproj.nuget.dgspec.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/DailyPuzzle/obj/DailyPuzzle.csproj.nuget.g.props" beforeDir="false" afterPath="$PROJECT_DIR$/DailyPuzzle/obj/DailyPuzzle.csproj.nuget.g.props" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/DailyPuzzle/obj/Debug/net8.0/DailyPuzzle.AssemblyInfo.cs" beforeDir="false" afterPath="$PROJECT_DIR$/DailyPuzzle/obj/Debug/net8.0/DailyPuzzle.AssemblyInfo.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/DailyPuzzle/obj/Debug/net8.0/DailyPuzzle.AssemblyInfoInputs.cache" beforeDir="false" afterPath="$PROJECT_DIR$/DailyPuzzle/obj/Debug/net8.0/DailyPuzzle.AssemblyInfoInputs.cache" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/DailyPuzzle/obj/project.assets.json" beforeDir="false" afterPath="$PROJECT_DIR$/DailyPuzzle/obj/project.assets.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/DailyPuzzle/obj/project.nuget.cache" beforeDir="false" afterPath="$PROJECT_DIR$/DailyPuzzle/obj/project.nuget.cache" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/DailyPuzzle/obj/rider.project.restore.info" beforeDir="false" afterPath="$PROJECT_DIR$/DailyPuzzle/obj/rider.project.restore.info" afterDir="false" />
-    </list>
+    <list default="true" id="9b2445c2-f575-41a9-9d6b-36fe20821410" name="Changes" comment="" />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -147,7 +137,7 @@
       <updated>1772123501355</updated>
       <workItem from="1772123502515" duration="4000" />
       <workItem from="1772123723746" duration="2715000" />
-      <workItem from="1772128700668" duration="608000" />
+      <workItem from="1772128700668" duration="674000" />
     </task>
     <servers />
   </component>

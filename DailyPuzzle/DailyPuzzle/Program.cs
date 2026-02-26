@@ -1,13 +1,14 @@
 var builder = WebApplication.CreateBuilder(args);
 var app = builder.Build();
 
-app.MapGet("/api/daily-image", () =>
+app.MapGet("/daily-image", (HttpContext context) =>
 {
-    var imageUrl = $"{app.Urls.First()}/images/PuzzleDemo.png";
+    var baseUrl = $"{context.Request.Scheme}://{context.Request.Host}";
+    var imageUrl = $"{baseUrl}/images/PuzzleDemo.png";
 
     return Results.Ok(new
     {
-        imageUrl
+        imageUrl = imageUrl
     });
 });
 
