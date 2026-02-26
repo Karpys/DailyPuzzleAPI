@@ -5,16 +5,29 @@
     <projectFile profileName="http">DailyPuzzle/DailyPuzzle.csproj</projectFile>
     <projectFile profileName="https">DailyPuzzle/DailyPuzzle.csproj</projectFile>
   </component>
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
   <component name="ChangeListManager">
-    <list default="true" id="9b2445c2-f575-41a9-9d6b-36fe20821410" name="Changes" comment="" />
+    <list default="true" id="9b2445c2-f575-41a9-9d6b-36fe20821410" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/DailyPuzzle/wwwroot/images/PuzzleDemo.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/.idea.DailyPuzzle/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/.idea.DailyPuzzle/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/DailyPuzzle/Program.cs" beforeDir="false" afterPath="$PROJECT_DIR$/DailyPuzzle/Program.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/DailyPuzzle/Properties/launchSettings.json" beforeDir="false" afterPath="$PROJECT_DIR$/DailyPuzzle/Properties/launchSettings.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/DailyPuzzle/obj/Debug/net8.0/DailyPuzzle.AssemblyInfo.cs" beforeDir="false" afterPath="$PROJECT_DIR$/DailyPuzzle/obj/Debug/net8.0/DailyPuzzle.AssemblyInfo.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/DailyPuzzle/obj/Debug/net8.0/DailyPuzzle.AssemblyInfoInputs.cache" beforeDir="false" afterPath="$PROJECT_DIR$/DailyPuzzle/obj/Debug/net8.0/DailyPuzzle.AssemblyInfoInputs.cache" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
     <option name="LAST_RESOLUTION" value="IGNORE" />
   </component>
-  <component name="ProjectColorInfo"><![CDATA[{
-  "associatedIndex": 8
-}]]></component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/.." />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 8
+}</component>
   <component name="ProjectId" id="3ADO6gKnS5hM2WeNxiM4ozpBmfA" />
   <component name="ProjectViewState">
     <option name="hideEmptyMiddlePackages" value="true" />
@@ -22,9 +35,22 @@
   </component>
   <component name="PropertiesComponent"><![CDATA[{
   "keyToString": {
+    ".NET Launch Settings Profile.DailyPuzzle: IIS Express.executor": "Run",
     "RunOnceActivity.ShowReadmeOnStart": "true",
+    "git-widget-placeholder": "master",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
     "nodejs_package_manager_path": "npm",
     "vue.rearranger.settings.migration": "true"
+  },
+  "keyToStringList": {
+    "rider.external.source.directories": [
+      "C:\\Users\\Rémi\\AppData\\Roaming\\JetBrains\\Rider2024.1\\resharper-host\\DecompilerCache",
+      "C:\\Users\\Rémi\\AppData\\Roaming\\JetBrains\\Rider2024.1\\resharper-host\\SourcesCache",
+      "C:\\Users\\Rémi\\AppData\\Local\\Symbols\\src"
+    ]
   }
 }]]></component>
   <component name="RunManager" selected=".NET Launch Settings Profile.DailyPuzzle: IIS Express">
@@ -83,6 +109,7 @@
       <option name="presentableId" value="Default" />
       <updated>1772123501355</updated>
       <workItem from="1772123502515" duration="4000" />
+      <workItem from="1772123723746" duration="1337000" />
     </task>
     <servers />
   </component>
@@ -90,6 +117,29 @@
     <option name="version" value="3" />
   </component>
   <component name="UnityProjectConfiguration" hasMinimizedUI="false" />
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State>
+              <option name="FILTERS">
+                <map>
+                  <entry key="branch">
+                    <value>
+                      <list>
+                        <option value="master" />
+                      </list>
+                    </value>
+                  </entry>
+                </map>
+              </option>
+            </State>
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
   <component name="VcsManagerConfiguration">
     <option name="CLEAR_INITIAL_COMMIT_MESSAGE" value="true" />
   </component>

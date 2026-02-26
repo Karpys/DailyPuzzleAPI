@@ -1,0 +1,39 @@
+{
+  "Version": 1,
+  "Hash": "UI7jVP4k/mYrGk9EmiIAOPknR5xbsQ9Dk8oOUnrBWtA=",
+  "Source": "DailyPuzzle",
+  "BasePath": "_content/DailyPuzzle",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [
+    {
+      "Name": "DailyPuzzle\\wwwroot",
+      "Source": "DailyPuzzle",
+      "ContentRoot": "D:\\ProgrammingProject\\DailyPuzzle\\DailyPuzzle\\DailyPuzzle\\wwwroot\\",
+      "BasePath": "_content/DailyPuzzle",
+      "Pattern": "**"
+    }
+  ],
+  "Assets": [
+    {
+      "Identity": "D:\\ProgrammingProject\\DailyPuzzle\\DailyPuzzle\\DailyPuzzle\\wwwroot\\images\\PuzzleDemo.png",
+      "SourceId": "DailyPuzzle",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\ProgrammingProject\\DailyPuzzle\\DailyPuzzle\\DailyPuzzle\\wwwroot\\",
+      "BasePath": "_content/DailyPuzzle",
+      "RelativePath": "images/PuzzleDemo.png",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "PreferTarget",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\images\\PuzzleDemo.png"
+    }
+  ]
+}

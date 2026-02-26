@@ -1,0 +1,25 @@
+{
+  "Files": [
+    {
+      "Id": "D:\\ProgrammingProject\\DailyPuzzle\\DailyPuzzle\\DailyPuzzle\\wwwroot\\images\\PuzzleDemo.png",
+      "PackagePath": "staticwebassets\\images\\PuzzleDemo.png"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.DailyPuzzle.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.build.DailyPuzzle.props",
+      "PackagePath": "build\\DailyPuzzle.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildMultiTargeting.DailyPuzzle.props",
+      "PackagePath": "buildMultiTargeting\\DailyPuzzle.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildTransitive.DailyPuzzle.props",
+      "PackagePath": "buildTransitive\\DailyPuzzle.props"
+    }
+  ],
+  "ElementsToRemove": []
+}
