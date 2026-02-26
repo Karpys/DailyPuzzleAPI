@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("DailyPuzzle")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+ec1c71420593d524bff874bd218901a5e14e85a8")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+c3d3ae4536e14024f15d9f4d24ee95b93001ee3a")]
 [assembly: System.Reflection.AssemblyProductAttribute("DailyPuzzle")]
 [assembly: System.Reflection.AssemblyTitleAttribute("DailyPuzzle")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

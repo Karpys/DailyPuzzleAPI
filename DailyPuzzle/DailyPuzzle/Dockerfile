@@ -20,4 +20,4 @@ ENV ASPNETCORE_URLS=http://+:8080
 EXPOSE 8080
 
 # Commande pour lancer l'API
-ENTRYPOINT ["dotnet", "DailyPuzzleAPI.dll"]
+ENTRYPOINT ["dotnet", "DailyPuzzle.dll"]
